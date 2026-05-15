@@ -1,4 +1,4 @@
-# 
+# Enhance your Polymarket trading with premium Polymarket Module | smart-contract-integration + market-making, the #1 module. Includes smart-contract-integration and market-making
 
 
 
